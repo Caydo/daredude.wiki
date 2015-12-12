@@ -12,4 +12,4 @@ God of war
 
 Rhythm game
 
-Judgement game (St Peter Please)
+Judgement game (St Peter's Please)
