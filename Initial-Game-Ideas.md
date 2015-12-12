@@ -2,20 +2,20 @@ Initial game ideas can live here post-call and meeting and stuff.
 
 Interesting to David:
 
-Judgement game (St Peter's Please)
+* Judgement game (St Peter's Please)
 
-Traffic controller
+* Traffic controller
 
-Choose two adventure game (lifeline)
-
-
+* Choose two adventure game (lifeline)
 
 
-Prisoner's dilemma
 
-Tower builder
+Not interesting to David:
+* Prisoner's dilemma
 
-God of war (action sequences)
+* Tower builder
 
-Rhythm game (endless runner?)
+* God of war (action sequences)
+
+* Rhythm game (endless runner?)
 
