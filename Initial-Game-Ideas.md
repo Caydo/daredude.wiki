@@ -11,7 +11,7 @@ Interesting to David:
 
 
 Not interesting to David:
-* Prisoner's dilemma
+* Prisoner's dilemma (robots did it)
 
 * Tower builder
 
