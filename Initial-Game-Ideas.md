@@ -1,1 +1,7 @@
 Initial game ideas can live here post-call and meeting and stuff.
+
+Prisoner's dilemma
+
+Traffic controller
+
+Tower builder
