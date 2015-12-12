@@ -6,9 +6,9 @@ Traffic controller
 
 Tower builder
 
-Choose two adventure game
+Choose two adventure game (lifeline)
 
-God of war
+God of war (action sequences)
 
 Rhythm game (endless runner?)
 
