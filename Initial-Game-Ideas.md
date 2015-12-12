@@ -10,6 +10,6 @@ Choose two adventure game
 
 God of war
 
-Rhythm game
+Rhythm game (endless runner?)
 
 Judgement game (St Peter's Please)
