@@ -1,5 +1,30 @@
-Format: 
+## Format: 
 
 [Person] Task description 
 
+## List:
+
 [Tom] 3D text look better 
+
+[Scott] Ensure no repeats on stinger text subtitle
+
+Randomly different color cars (texture swap?)
+
+Show cars that navigated the intersection on the report card
+
+Ensure no repeats on people in the judgement game 
+
+[David / KC] Add new people data 
+
+[Scott] Menu Screen
+
+[Scott prototype] VO?
+
+Some indication of car about to 'run the red light '
+
+Screeching Brakes (second collider for cars, longer than car model
+
+[David] Investigate question system bugs / question repeats
+
+return to menu on report card 'ok button' (this is my interpretation of 'Title on traits but')
+
