@@ -30,6 +30,6 @@ Screeching Brakes (second collider for cars, longer than car model
 
 <strike>[Joe]return to menu on report card 'ok button' (this is my interpretation of 'Title on traits but')</strike>
 
-Make virtual buttons work? and also only show on mobile? 
+<strike>Make virtual buttons work? and also only show on mobile?</strike>
 
 General QA? look for bugs etc 
