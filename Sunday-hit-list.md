@@ -22,7 +22,7 @@ Show cars that navigated the intersection on the report card
 
 [Scott prototype] VO?
 
-[Joe] Some indication of car about to 'run the red light '
+<strike>[Joe] Some indication of car about to 'run the red light '</strike>
 
 Screeching Brakes (second collider for cars, longer than car model
 
