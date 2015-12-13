@@ -28,5 +28,5 @@ Screeching Brakes (second collider for cars, longer than car model
 
 [David] Investigate question system bugs / question repeats
 
-return to menu on report card 'ok button' (this is my interpretation of 'Title on traits but')
+<strike>[Joe]return to menu on report card 'ok button' (this is my interpretation of 'Title on traits but')</strike>
 
