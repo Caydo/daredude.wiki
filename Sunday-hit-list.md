@@ -8,7 +8,7 @@
 
 [Tom] 3D text look better 
 
-[Scott] Ensure no repeats on stinger text subtitle
+<strike>[Scott] Ensure no repeats on stinger text subtitle</strike>
 
 <strike>[Joe] Randomly different color cars (texture swap?)</strike>
 
@@ -18,7 +18,7 @@ Show cars that navigated the intersection on the report card
 
 [David / KC] Add new people data 
 
-[Scott] Menu Screen
+<strike>[Scott] Menu Screen</strike>
 
 [Scott prototype] VO?
 
