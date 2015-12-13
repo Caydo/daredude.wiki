@@ -12,7 +12,7 @@
 
 <strike>[Joe] Randomly different color cars (texture swap?)</strike>
 
-Show cars that navigated the intersection on the report card
+[Joe] Show cars that navigated the intersection on the report card
 
 <strike>[Joe]Ensure no repeats on people in the judgement game</strike>
 
