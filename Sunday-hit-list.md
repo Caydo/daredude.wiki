@@ -20,7 +20,7 @@
 
 <strike>[Scott] Menu Screen</strike>
 
-[Scott prototype] VO?
+<strike>[Scott prototype] VO? can't figure out how to set it to a proper volume </strike>
 
 <strike>[Joe] Some indication of car about to 'run the red light '</strike>
 
