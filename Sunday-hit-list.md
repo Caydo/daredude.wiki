@@ -2,6 +2,8 @@
 
 [Person] Task description 
 
+<strike>Completed Task</strike>
+
 ## List:
 
 [Tom] 3D text look better 
