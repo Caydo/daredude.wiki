@@ -10,7 +10,7 @@
 
 [Scott] Ensure no repeats on stinger text subtitle
 
-[Joe]Randomly different color cars (texture swap?)
+[Joe] Randomly different color cars (texture swap?)
 
 Show cars that navigated the intersection on the report card
 
