@@ -14,7 +14,7 @@ Randomly different color cars (texture swap?)
 
 Show cars that navigated the intersection on the report card
 
-<strike>Ensure no repeats on people in the judgement game</strike>
+<strike>[Joe]Ensure no repeats on people in the judgement game</strike>
 
 [David / KC] Add new people data 
 
