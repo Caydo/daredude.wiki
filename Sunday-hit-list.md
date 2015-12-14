@@ -6,7 +6,7 @@
 
 ## List:
 
-[Tom] 3D text look better 
+<strike>[Tom] 3D text look better</strike>
 
 <strike>[Scott] Ensure no repeats on stinger text subtitle</strike>
 
