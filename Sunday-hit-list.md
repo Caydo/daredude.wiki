@@ -24,7 +24,7 @@
 
 <strike>[Joe] Some indication of car about to 'run the red light '</strike>
 
-Screeching Brakes (second collider for cars, longer than car model
+<strike>Screeching Brakes (second collider for cars, longer than car model</strike>
 
 [David] Investigate question system bugs / question repeats
 
