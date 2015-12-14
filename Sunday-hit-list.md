@@ -16,7 +16,7 @@
 
 <strike>[Joe]Ensure no repeats on people in the judgement game</strike>
 
-[David / KC] Add new people data 
+<strike>[David / KC] Add new people data </strike>
 
 <strike>[Scott] Menu Screen</strike>
 
@@ -26,10 +26,10 @@
 
 <strike>Screeching Brakes (second collider for cars, longer than car model</strike>
 
-[David] Investigate question system bugs / question repeats
+<strike>[David] Investigate question system bugs / question repeats</strike>
 
 <strike>[Joe]return to menu on report card 'ok button' (this is my interpretation of 'Title on traits but')</strike>
 
 <strike>Make virtual buttons work? and also only show on mobile?</strike>
 
-General QA? look for bugs etc 
+<strike>General QA? look for bugs etc </strike>>
